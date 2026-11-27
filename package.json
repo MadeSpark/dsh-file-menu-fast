@@ -1,0 +1,36 @@
+{
+  "name": "@local/dsh-file-menu-fast",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "文件右键菜单秒开：Host 按扩展名缓存文件关联查询，浏览器侧再加超时兜底，避开 1s 菜单预算导致的“操作失败，请重试”。",
+  "license": "MIT",
+  "author": "MadeSpark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MadeSpark/dsh-file-menu-fast.git"
+  },
+  "homepage": "https://github.com/MadeSpark/dsh-file-menu-fast#readme",
+  "bugs": "https://github.com/MadeSpark/dsh-file-menu-fast/issues",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

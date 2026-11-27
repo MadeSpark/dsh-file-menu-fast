@@ -1,0 +1,4 @@
+# dsh-file-menu-fast: one Host row; the same package also ships a browser fallback.
+- insert:
+    - id: dsh-file-menu-fast
+      name: '@local/dsh-file-menu-fast'
